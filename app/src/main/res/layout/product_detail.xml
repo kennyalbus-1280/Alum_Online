@@ -1,0 +1,294 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/product_detail_scrollview"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary"
+    android:fillViewport="true"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Product Images Carousel -->
+        <ImageView
+            android:id="@+id/product_images_viewpager"
+            android:layout_width="match_parent"
+            android:layout_height="320dp"
+            android:src="@drawable/galaxy_black_banner"
+            android:layout_marginBottom="8dp"
+            android:contentDescription="string/product_images" />
+
+
+
+        <!-- Product Title -->
+        <TextView
+            android:id="@+id/product_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Elegant Leather Jacket"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Price and Stock Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:id="@+id/product_price"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="$49.99"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                 />
+
+            <TextView
+                android:id="@+id/product_stock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="In Stock"
+                android:textSize="14sp"
+                 />
+        </LinearLayout>
+
+        <!-- Ratings and Reviews Summary -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/star"
+                android:contentDescription="string/rating_star" />
+
+            <TextView
+                android:id="@+id/product_rating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4.7"
+                android:textSize="16sp"
+                android:textColor="@color/black"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="12dp" />
+
+            <TextView
+                android:id="@+id/product_reviews_count"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="(128 reviews)"
+                android:textSize="14sp"
+                />
+        </LinearLayout>
+
+        <!-- Expandable Product Description -->
+        <TextView
+            android:id="@+id/product_description"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This elegant leather jacket is crafted from premium materials, offering both style and durability. Perfect for all seasons, it features a classic design with modern touches."
+            android:textSize="16sp"
+            android:textColor="@color/black"
+            android:maxLines="4"
+            android:ellipsize="end"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/expand_description_toggle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Read more"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <!-- Quantity Selector -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+
+            <Button
+                android:id="@+id/quantity_decrease_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:backgroundTint="@color/black"
+                android:contentDescription="string/decrease_quantity" />
+
+            <TextView
+                android:id="@+id/quantity_text"
+                android:layout_width="48dp"
+                android:layout_height="wrap_content"
+                android:text="1"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp" />
+
+            <!--suppress AndroidUnknownAttribute -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/quantity_increase_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:icon="@drawable/plus"
+                android:iconTint="@color/black"
+                android:backgroundTint="@color/black"
+                android:contentDescription="string/increase_quantity" />
+        </LinearLayout>
+
+        <!-- Add to Cart Button -->
+        <Button
+            android:id="@+id/add_to_cart_button"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="string add to cart"
+            android:textSize="18sp"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/black"
+            android:layout_marginBottom="32dp" />
+
+        <!-- Product Specifications Section -->
+        <TextView
+            android:id="@+id/specifications_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Specifications"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:id="@+id/specifications_container"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+
+            <!-- Example Specification Item -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingVertical="4dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Material"
+                    android:textSize="16sp"
+                     />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Genuine Leather"
+                    android:textSize="16sp"
+                    android:textColor="@color/black" />
+            </LinearLayout>
+
+            <!-- Add more specification items similarly -->
+        </LinearLayout>
+
+        <!-- Seller Information -->
+        <TextView
+            android:id="@+id/seller_info_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seller Information"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="@color/grey"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:id="@+id/seller_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FashionStore Inc."
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/black" />
+
+            <TextView
+                android:id="@+id/seller_rating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rating: 4.8 ★"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp" />
+
+            <TextView
+                android:id="@+id/seller_contact"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Contact: support@fashion_store.com"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Customer Reviews Section -->
+        <TextView
+            android:id="@+id/reviews_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Customer Reviews"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/reviews_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+             />
+
+        <!-- Related Products Section -->
+        <TextView
+            android:id="@+id/related_products_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Related Products"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="12dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/related_products_recycler_view"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:orientation="horizontal"
+            android:scrollbars="horizontal"
+            />
+
+    </LinearLayout>
+</ScrollView>

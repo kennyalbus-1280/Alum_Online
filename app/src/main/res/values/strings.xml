@@ -1,0 +1,24 @@
+<resources>
+    <!--home_page_data-->
+    <string name="app_name">Alum online</string>
+    <string name="get_started_title">Start</string>
+    <string name="register_title">Alum Online</string>
+    <string name="slogan">Simple shopping experience</string>
+    <!--register page-->
+    <string name="title">Alum Online</string>
+    <string name="registered">Please register to get started</string>
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm your password</string>
+    <string name="register">Register</string>
+    <string name="already_have_an_account">Already have an account?, login</string>
+    <string name="not_registered">Not registered?, click here</string>
+    <!--login page-->
+    <string name="enter_name">Enter full name</string>
+    <string name="enter_email">Enter your email</string>
+    <string name="enter_password">Enter your password</string>
+    <string name="login">Login</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="laptop_and_desktops">laptop and desktops</string>
+</resources>

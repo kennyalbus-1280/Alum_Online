@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    M<!-- res/values/styles.xml -->
+<style name="CustomFontStyle">
+    <item name="android:fontFamily">@font/caviar_dreams</item>
+</style>
+
+</resources>

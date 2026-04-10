@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey">#FF888888</color>
+    <color name="blue">#FF0000FF</color>
+    <color name="red">#FFFF0000</color>
+    <color name="mold">#ecebe4</color>
+    <color name="primary">#ecebe4</color>
+    <!--autumn orchard combination-->
+        <color name="lazy_orange">#FFFF8000</color>
+    <color name="lazy_purple">#8E4585</color>
+    <color name="maroon">#80FF0000</color>
+    <color name="calm_yellow">#DAA520</color>
+    <color name="calm_green">#008000</color>
+    <color name="deep_marron">#660033</color>
+    <!--light tone combination-->
+    <color name="coral">#FFFF8080</color>
+    <color name="lime">#FF00FF00</color>
+    <color name="aqua">#FF00FFFF</color>
+    <color name="lavender">#FFB0E0E6</color>
+    <color name="lavender_blue">#FF87CEFA</color>
+    <color name="indigo">#FF4B0082</color>
+    <color name="magenta">#FFFF00FF</color>
+    <color name="olive_green">#FF808000</color>
+    <color name="orange_red">#FFFF4500</color>
+    <color name="peach_puff">#FFFFDAB9</color>
+    <color name="plum">#FFDDA0DD</color>
+    <color name="powder_blue">#FFB0E0E6</color>
+    <color name="rosy_brown">#FFBC8F8F</color>
+    <color name="salmon">#FFFFA07A</color>
+    <color name="sea_green">#FF2E8B57</color>
+    <color name="sienna">#FFA0522D</color>
+    <color name="spring_green">#FF00FF7F</color>
+    <color name="tan">#FFD2B48C</color>
+    <color name="thistle">#FFD8BFD8</color>
+    <color name="hot_pink">#FFFF69B4</color>
+    <color name="pink">#FFFFC0CB</color>
+    <color name="light_blue">#FF87CEFA</color>
+    <color name="light_green">#FF90EE90</color>
+    <color name="light_purple">#FFD8BFD8</color>
+    <color name="light_orange">#FFFFA500</color>
+    <color name="light_yellow">#FFFFD8B1</color>
+    <color name="light_grey">#FFC0C0C0</color>
+    <color name="light_black">#FF808080</color>
+
+    <!--dark tone combination-->
+    <color name="purple">#FF800080</color>
+    <color name="orange">#FFFF6600</color>
+    <color name="yellow">#FFFFCC00</color>
+
+    <!--summer breeze combination-->
+    <color name="cool_yellow">#FFEB3B</color>
+    <color name="light_coral">#F88379</color>
+    <color name="teal">#FF008080</color>
+    <color name="light_sky_blue">#82C8E5</color>
+    <color name="durst_gray">#E6D8C4</color>
+    <color name="olive">#FF808000</color>
+    <color name="navy">#FF000080</color>
+    <color name="fuchsia">#FFFF00FF</color>
+    <color name="b">#2563EB</color>
+    <color name="g">#F5F7FA</color>
+
+
+<!--winter snow combination-->
+    <color name="light_pink">#4B5563</color>
+<color name="lone_blue">#4272FF</color>
+</resources>
